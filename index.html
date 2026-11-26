@@ -1,1 +1,276 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seu presente chegou | Italínea Sol</title>
+<meta property="og:title" content="Seu presente chegou | Italínea Sol">
+<meta property="og:description" content="Uma surpresa especial de Natal para você e sua família.">
+<meta property="og:image" content="https://recepitalineapbs-coder.github.io/Convite_natal_Italinea_Sol/Previa_Italinea.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://recepitalineapbs-coder.github.io/Convite_natal_Italinea_Sol/">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#eeeade;
+ color:#142237;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+main{
+ max-width:540px;
+ margin:20px auto;
+ padding:15px;
+}
+.card{
+ background:#faf7ee;
+ border:1px solid #d3bc88;
+ border-radius:18px;
+ padding:30px 20px;
+ box-shadow:0 12px 40px #0002;
+ overflow:hidden;
+}
+.brand{
+ font-family:Georgia,serif;
+ font-size:42px;
+ font-weight:bold;
+}
+small{letter-spacing:3px}
+h1{
+ font-family:Georgia,serif;
+ font-style:italic;
+ font-weight:normal;
+ font-size:43px;
+ margin:24px 0;
+}
+p{line-height:1.65}
+.envelope{
+ position:relative;
+ height:210px;
+ margin:25px 0;
+ background:#eae3d3;
+ border:1px solid #d4c9af;
+ perspective:800px;
+}
+.flap{
+ position:absolute;
+ inset:0;
+ background:linear-gradient(150deg,#fffdf5,#d8cfb9);
+ clip-path:polygon(0 0,100% 0,50% 90%);
+ transform-origin:top;
+ transition:transform 1s;
+}
+.seal{
+ position:absolute;
+ top:105px;
+ left:50%;
+ transform:translateX(-50%);
+ width:85px;
+ height:85px;
+ border-radius:48%;
+ border:4px double #f3d28d;
+ background:radial-gradient(circle at 30% 25%,#f0cd82,#a36d25);
+ color:#fff0c7;
+ font:italic 60px Georgia;
+ cursor:pointer;
+ animation:pulse 2s infinite;
+}
+@keyframes pulse{
+ 50%{box-shadow:0 0 25px #c69b45}
+}
+.opening .flap{transform:rotateX(170deg)}
+.opening .seal{opacity:0;transition:opacity .5s}
+button,a.btn{
+ display:block;
+ width:100%;
+ padding:15px;
+ margin:12px 0;
+ border:1px solid #b89148;
+ border-radius:30px;
+ background:#142237;
+ color:white;
+ font-size:15px;
+ text-decoration:none;
+ cursor:pointer;
+}
+.gold{
+ background:linear-gradient(120deg,#ac7c32,#e8c780)!important;
+ color:#142237!important;
+}
+.details{
+ border:1px solid #b89148;
+ border-radius:15px;
+ padding:15px;
+ margin:20px 0;
+}
+#invite{display:none}
+.reveal{animation:reveal 1s ease both}
+@keyframes reveal{
+ from{opacity:0;transform:translateY(40px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.particle{
+ position:fixed;
+ top:-20px;
+ background:#caa34e;
+ pointer-events:none;
+ animation:fall 3s linear forwards;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(540deg);opacity:0}
+}
+.preview{
+ width:100%;
+ border-radius:12px;
+ margin-bottom:15px;
+}
+#countdown{font-size:14px;color:#947033}
+</style>
+</head>
+<body>
+<main>
+
+<section id="cover" class="card">
+<div class="brand">Italínea</div>
+<small>MÓVEIS PLANEJADOS</small>
+<p>SEU PRESENTE CHEGOU</p>
+<h1>Feito para você</h1>
+<p>E PARA QUEM FAZ PARTE DA<br>SUA HISTÓRIA.</p>
+
+<div class="envelope" id="envelope">
+<div class="flap"></div>
+<button class="seal" style="width:85px;margin:0"
+ onclick="openInvite()" aria-label="Abrir envelope">i</button>
+</div>
+
+<button class="gold" onclick="openInvite()">
+DESCUBRA SUA SURPRESA
+</button>
+<p style="font-size:12px">
+Toque no lacre para abrir seu presente
+</p>
+</section>
+
+<section id="invite" class="card">
+<div class="brand">Italínea</div>
+<small>MÓVEIS PLANEJADOS</small>
+
+<p>Neste Natal, queremos celebrar nossa parceria
+com um momento único e cheio de significado.</p>
+
+<h1>Ensaio Fotográfico</h1>
+<small>N A T A L I N O</small>
+
+<p>Você e sua família são nossos convidados para
+viver essa experiência especial, em um cenário encantador.</p>
+
+<div class="details">
+<strong>02 DE DEZEMBRO DE 2026</strong>
+<p>16h às 19h30</p>
+<strong>Showroom Italínea Sol</strong>
+<p>Rotatória da Folha 27, Nova Marabá</p>
+<strong>Ensaio com horário agendado</strong>
+</div>
+
+<p id="countdown"></p>
+
+<a class="btn gold"
+ href="https://wa.me/5594984108989?text=Ol%C3%A1%21%20Recebi%20o%20convite%20da%20Ital%C3%ADnea%20e%20gostaria%20de%20agendar%20meu%20ensaio%20fotogr%C3%A1fico%20natalino.">
+Agendar meu ensaio
+</a>
+
+<a class="btn"
+ href="https://maps.app.goo.gl/LkiqrBWwASyPUJoR7">
+Como chegar
+</a>
+
+<a class="btn"
+ href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ensaio+Fotografico+Natalino+Italinea&dates=20261202T190000Z%2F20261202T223000Z&location=Showroom+Italinea+Sol+Nova+Maraba&details=Evento+com+horario+agendado">
+Adicionar à agenda
+</a>
+
+<button onclick="shareInvite()">
+Compartilhar convite
+</button>
+
+<p>Um gesto de carinho da Italínea para quem
+transforma espaços e realiza sonhos.</p>
+
+<h1>Esperamos por você!</h1>
+
+<p>Obtenha mais informações com nossa equipe.</p>
+
+<button onclick="closeInvite()">
+Reabrir envelope
+</button>
+</section>
+</main>
+
+<script>
+const cover=document.getElementById('cover');
+const invite=document.getElementById('invite');
+const envelope=document.getElementById('envelope');
+const site='https://recepitalineapbs-coder.github.io/Convite_natal_Italinea_Sol/';
+let opening=false;
+
+function openInvite(){
+ if(opening)return;
+ opening=true;
+ envelope.classList.add('opening');
+ setTimeout(()=>{
+  cover.style.display='none';
+  invite.style.display='block';
+  invite.classList.add('reveal');
+  window.scrollTo(0,0);
+  confetti();
+  opening=false;
+ },1000);
+}
+
+function closeInvite(){
+ invite.style.display='none';
+ invite.classList.remove('reveal');
+ envelope.classList.remove('opening');
+ cover.style.display='block';
+ window.scrollTo(0,0);
+}
+
+function confetti(){
+ for(let i=0;i<35;i++){
+  const p=document.createElement('span');
+  p.className='particle';
+  p.style.left=Math.random()*100+'vw';
+  p.style.width='6px';
+  p.style.height='9px';
+  p.style.animationDelay=Math.random()+'s';
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),4500);
+ }
+}
+
+function shareInvite(){
+ const message='Seu presente chegou! Abra sua surpresa especial de Natal da Italínea: '+site;
+ window.location.href='https://wa.me/?text='+encodeURIComponent(message);
+}
+
+function countdown(){
+ const event=new Date('2026-12-02T16:00:00-03:00');
+ const diff=event-new Date();
+ const el=document.getElementById('countdown');
+ if(diff<=0){
+  el.textContent='Chegou o grande dia!';
+  return;
+ }
+ const d=Math.floor(diff/86400000);
+ const h=Math.floor(diff/3600000)%24;
+ const m=Math.floor(diff/60000)%60;
+ el.textContent='Faltam '+d+' dias, '+h+' horas e '+m+' minutos';
+}
+countdown();
+setInterval(countdown,1000);
+</script>
+</body>
+</html>
+
